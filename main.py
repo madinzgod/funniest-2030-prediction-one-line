@@ -4,20 +4,20 @@
 Writes one funny, realistic, wholesome prediction about ordinary life
 in 2030 to /output/entry.txt. The gate allows 1 to 160 characters.
 
-Version 5, more human than the vacuum treaty: the robot barista is
-the one machine the kit itself names, and by 2030 it will remember
-far more than an order -- a breakup, and the customer's daily lie
-that this is their only coffee. The wit is that memory; the warmth
-is what it does with it, writing encouragement on the cup instead of
-judging. Believable loyalty-app memory, gentle, punch at the end.
+Version 6, the widest and warmest: every family already lives in a
+group chat with hundreds of unread messages, so a 2030 AI summariser
+inside it is the most believable forecast here. The wit is the
+compression -- 400 messages become three lines every family on earth
+recognises: mother says eat, father sent a blurry photo, dinner is
+Sunday. Specific, gentle, no butt of the joke, punch in the list.
 """
 
 import os
 
 LINE = (
-    "In 2030, the robot barista will remember your order, your "
-    "breakup, and your daily 'just one coffee' lie, then write "
-    "'you've got this' on the cup."
+    "In 2030, every family group chat will have an AI that "
+    "summarises 400 messages as: 'Mom says eat, Dad sent a blurry "
+    "photo, dinner is Sunday.'"
 )
 
 MAX_CHARS = 160
