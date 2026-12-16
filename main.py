@@ -4,21 +4,20 @@
 Writes one funny, realistic, wholesome prediction about ordinary life
 in 2030 to /output/entry.txt. The gate allows 1 to 160 characters.
 
-Version 4, wider than the goldfish: two household machines-and-pet
-rivals stop fighting and start negotiating. The dog's smart collar
-and the robot vacuum both want the same sunny floor; by 2030 they
-will settle it like flatmates -- sunny spot for one, crumbs for the
-other, and a shared secret about the chewed slipper. Believable
-because both devices already exist and already map the home; warm
-because the treaty protects everyone; punch in the last clause.
+Version 5, more human than the vacuum treaty: the robot barista is
+the one machine the kit itself names, and by 2030 it will remember
+far more than an order -- a breakup, and the customer's daily lie
+that this is their only coffee. The wit is that memory; the warmth
+is what it does with it, writing encouragement on the cup instead of
+judging. Believable loyalty-app memory, gentle, punch at the end.
 """
 
 import os
 
 LINE = (
-    "In 2030, the dog's smart collar will negotiate with the robot "
-    "vacuum: the sunny spot for one, the crumbs for the other, and "
-    "the chewed slipper stays secret."
+    "In 2030, the robot barista will remember your order, your "
+    "breakup, and your daily 'just one coffee' lie, then write "
+    "'you've got this' on the cup."
 )
 
 MAX_CHARS = 160
