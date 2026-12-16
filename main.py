@@ -4,20 +4,21 @@
 Writes one funny, realistic, wholesome prediction about ordinary life
 in 2030 to /output/entry.txt. The gate allows 1 to 160 characters.
 
-Why this line: the judge weighs wit first, then believability,
-wholesomeness, and punch. A smart fridge that auto-orders groceries
-is a plausible 2030 kitchen, and the joke lands on a familiar family
-routine -- grandma interrogating the appliance, the appliance
-ratting out grandpa's midnight snacking. No sci-fi leap, no one is
-the butt of the joke, and the last clause carries the laugh.
+Version 2, a step up from the fridge line: instead of one appliance
+ratting out one person, the office coffee machine now knows the whole
+workplace -- every order, every mood, and exactly who took the last
+cup without refilling. The laugh is its loyalty: it silently sides
+with whoever refills it, a tiny workplace-justice twist that anyone
+who has faced an empty pot will recognise. Believable near-future
+office tech, warm, no one humiliated, punch in the last clause.
 """
 
 import os
 
 LINE = (
-    "In 2030, grandma will video-call the fridge to ask why it "
-    "ordered oat milk again, and the fridge will blame grandpa's "
-    "midnight snacking."
+    "In 2030, the office coffee machine will know everyone's order, "
+    "mood, and who left the pot empty, and silently side with "
+    "whoever refills it."
 )
 
 MAX_CHARS = 160
