@@ -4,20 +4,21 @@
 Writes one funny, realistic, wholesome prediction about ordinary life
 in 2030 to /output/entry.txt. The gate allows 1 to 160 characters.
 
-Version 3, a bigger twist than the coffee machine: the oldest school
-excuse in the world meets 2030 evidence. A kid blames the virtual
-goldfish for eating the homework -- and the goldfish, being software
-with logs, produces timestamped proof it was asleep. The surprise is
-the pet defending itself with receipts; the believability is that
-every 2030 toy and tablet keeps a log; it stays warm because nobody
-is punished, the excuse simply dies in public. Punch last: asleep.
+Version 4, wider than the goldfish: two household machines-and-pet
+rivals stop fighting and start negotiating. The dog's smart collar
+and the robot vacuum both want the same sunny floor; by 2030 they
+will settle it like flatmates -- sunny spot for one, crumbs for the
+other, and a shared secret about the chewed slipper. Believable
+because both devices already exist and already map the home; warm
+because the treaty protects everyone; punch in the last clause.
 """
 
 import os
 
 LINE = (
-    "In 2030, a kid will blame the virtual goldfish for eating the "
-    "homework, and it will reply with timestamped proof it was asleep."
+    "In 2030, the dog's smart collar will negotiate with the robot "
+    "vacuum: the sunny spot for one, the crumbs for the other, and "
+    "the chewed slipper stays secret."
 )
 
 MAX_CHARS = 160
