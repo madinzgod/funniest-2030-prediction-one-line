@@ -4,20 +4,21 @@
 Writes one funny, realistic, wholesome prediction about ordinary life
 in 2030 to /output/entry.txt. The gate allows 1 to 160 characters.
 
-Version 6, the widest and warmest: every family already lives in a
-group chat with hundreds of unread messages, so a 2030 AI summariser
-inside it is the most believable forecast here. The wit is the
-compression -- 400 messages become three lines every family on earth
-recognises: mother says eat, father sent a blurry photo, dinner is
-Sunday. Specific, gentle, no butt of the joke, punch in the list.
+Version 7, a new domain with a sharper twist than the family-chat
+summariser: smart doorbells already recognise faces and parcels, so
+by 2030 one that knows the household's social weather is believable.
+The wit is the three-way split -- rider greeted by name, dog stood
+down, owner warned -- and the punch is the most feared visitor in
+suburbia: the neighbour arriving with homegrown zucchini. Gentle,
+specific, nobody is the butt except a vegetable nobody asked for.
 """
 
 import os
 
 LINE = (
-    "In 2030, every family group chat will have an AI that "
-    "summarises 400 messages as: 'Mom says eat, Dad sent a blurry "
-    "photo, dinner is Sunday.'"
+    "In 2030, your doorbell will greet the delivery rider by name, "
+    "tell the dog 'not for you,' and whisper to you: 'Quick, hide "
+    "-- neighbour, more zucchini.'"
 )
 
 MAX_CHARS = 160
