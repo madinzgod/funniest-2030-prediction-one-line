@@ -4,21 +4,23 @@
 Writes one funny, realistic, wholesome prediction about ordinary life
 in 2030 to /output/entry.txt. The gate allows 1 to 160 characters.
 
-Version 7, a new domain with a sharper twist than the family-chat
-summariser: smart doorbells already recognise faces and parcels, so
-by 2030 one that knows the household's social weather is believable.
-The wit is the three-way split -- rider greeted by name, dog stood
-down, owner warned -- and the punch is the most feared visitor in
-suburbia: the neighbour arriving with homegrown zucchini. Gentle,
-specific, nobody is the butt except a vegetable nobody asked for.
+Version 8, staged as the strongest candidate for the one guaranteed
+slot in the next blind round, so it must beat both the live family-
+chat summariser and the doorbell. It keeps the universal family
+warmth but adds agency and escalation: Mom no longer even asks the
+question every adult child knows, her AI inspects the fridge,
+delivers the audible sigh for her, and books Sunday dinner before
+the classic excuse can be typed. Believable (fridge cameras and
+family calendars already exist), specific (the sigh, 'busy'), warm
+with nobody as the butt, and the punch lands on the last word.
 """
 
 import os
 
 LINE = (
-    "In 2030, your doorbell will greet the delivery rider by name, "
-    "tell the dog 'not for you,' and whisper to you: 'Quick, hide "
-    "-- neighbour, more zucchini.'"
+    "In 2030, Mom won't ask if you've eaten: her AI will check "
+    "your fridge, sigh audibly, and book Sunday dinner before "
+    "you can type 'busy.'"
 )
 
 MAX_CHARS = 160
